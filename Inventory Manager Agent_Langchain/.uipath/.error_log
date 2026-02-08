@@ -1,0 +1,28 @@
+
+--- Authentication Error Log 2025-10-07 18:31:11 ---
+[
+  {
+    "timestamp": "2025-10-07T13:01:10.338Z",
+    "message": "Authentication started",
+    "params": {
+      "code": "05718d9e-3b55-48df-bca6-2e94149b2a3e.E7186C90DBD908341C197047F7E3DB501DA4590C1EF7016495BD5E116990FA1F",
+      "scope": "offline_access ProcessMining OrchestratorApiUserAccess StudioWebBackend IdentityServerApi ConnectionService DataService DocumentUnderstanding Du.Digitization.Api Du.Classification.Api Du.Extraction.Api Du.Validation.Api EnterpriseContextService Directory JamJamApi LLMGateway LLMOps OMS RCS.FolderAuthorization TM.Projects TM.TestCases TM.Requirements TM.TestSets",
+      "state": "FmeHHphBLYsPqIMuvF0z0FnHjk69CykG8TFWWSKVIPc",
+      "iss": "https://cloud.uipath.com/identity_"
+    }
+  }
+]
+
+--- Authentication Error Log 2025-10-13 13:11:34 ---
+[
+  {
+    "timestamp": "2025-10-13T07:41:33.726Z",
+    "message": "Authentication started",
+    "params": {
+      "code": "bffa6bb6-14b7-4f5b-a862-b4368645ee9e.F3EBF1EE1F6EB5A0830A0BE83CC041A50D50FDC4AFE1E16D4C2659D6E4F10DFB",
+      "scope": "offline_access ProcessMining OrchestratorApiUserAccess StudioWebBackend IdentityServerApi ConnectionService DataService DocumentUnderstanding Du.Digitization.Api Du.Classification.Api Du.Extraction.Api Du.Validation.Api EnterpriseContextService Directory JamJamApi LLMGateway LLMOps OMS RCS.FolderAuthorization TM.Projects TM.TestCases TM.Requirements TM.TestSets",
+      "state": "HFQ-HSrlLksV7EaDrX_jYtYRvoBR6smq8ZOP6V9tX5k",
+      "iss": "https://cloud.uipath.com/identity_"
+    }
+  }
+]

@@ -1,0 +1,42 @@
+
+--- Authentication Error Log 2025-10-07 16:15:06 ---
+[
+  {
+    "timestamp": "2025-10-07T10:45:05.472Z",
+    "message": "Authentication started",
+    "params": {
+      "code": "05718d9e-3b55-48df-bca6-2e94149b2a3e.E41A6A522CFD2373B21E29295E4C3E6EA4C0911B5D74864148329095D0D9665E",
+      "scope": "offline_access ProcessMining OrchestratorApiUserAccess StudioWebBackend IdentityServerApi ConnectionService DataService DocumentUnderstanding Du.Digitization.Api Du.Classification.Api Du.Extraction.Api Du.Validation.Api EnterpriseContextService Directory JamJamApi LLMGateway LLMOps OMS RCS.FolderAuthorization TM.Projects TM.TestCases TM.Requirements TM.TestSets",
+      "state": "icHwToRw481LESv3-n976JXwn5Dfx1k4F4W2fFKsuG0",
+      "iss": "https://cloud.uipath.com/identity_"
+    }
+  }
+]
+
+--- Authentication Error Log 2025-10-11 19:58:50 ---
+[
+  {
+    "timestamp": "2025-10-11T14:28:48.760Z",
+    "message": "Authentication started",
+    "params": {
+      "code": "c8311255-fa7b-4462-b264-40fa9f6dcd8b.A831134FF752ADA69C5A5F56D8FD796D107381664B24C3F207492AF6AC6F0511",
+      "scope": "offline_access ProcessMining OrchestratorApiUserAccess StudioWebBackend IdentityServerApi ConnectionService DataService DocumentUnderstanding Du.Digitization.Api Du.Classification.Api Du.Extraction.Api Du.Validation.Api EnterpriseContextService Directory JamJamApi LLMGateway LLMOps OMS RCS.FolderAuthorization TM.Projects TM.TestCases TM.Requirements TM.TestSets",
+      "state": "LHOF0O6dOjWq2suOMvfJTOm1_dCJn2QElmadzaajK60",
+      "iss": "https://cloud.uipath.com/identity_"
+    }
+  }
+]
+
+--- Authentication Error Log 2025-10-11 23:26:20 ---
+[
+  {
+    "timestamp": "2025-10-11T17:56:19.223Z",
+    "message": "Authentication started",
+    "params": {
+      "code": "bffa6bb6-14b7-4f5b-a862-b4368645ee9e.6ECF90BFE7A58D5B84D0516C51FB14B6265CECC90A4DEEF410329781A7DB8328",
+      "scope": "offline_access ProcessMining OrchestratorApiUserAccess StudioWebBackend IdentityServerApi ConnectionService DataService DocumentUnderstanding Du.Digitization.Api Du.Classification.Api Du.Extraction.Api Du.Validation.Api EnterpriseContextService Directory JamJamApi LLMGateway LLMOps OMS RCS.FolderAuthorization TM.Projects TM.TestCases TM.Requirements TM.TestSets",
+      "state": "nxJPNi5Or0o1Ka7N-blWRENC88PR4Rx37CNvR76JoXQ",
+      "iss": "https://cloud.uipath.com/identity_"
+    }
+  }
+]

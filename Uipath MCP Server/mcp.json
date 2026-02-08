@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "inventory-server": {
+      "transport": "stdio",
+      "command": "python",
+      "args": ["server.py"],
+      "env": {
+        "SUPABASE_URL": "https://jzsvlywsinihesjefdjx.supabase.co",
+        "SUPABASE_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp6c3ZseXdzaW5paGVzamVmZGp4Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc1OTEyNzg3NiwiZXhwIjoyMDc0NzAzODc2fQ.ZE74zbzZb6PfgCaC32SVqYvJRODzgorL5mM-W9zUl3M"
+      }
+    }
+  }
+}

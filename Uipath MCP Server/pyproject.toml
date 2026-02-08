@@ -1,0 +1,13 @@
+[project]
+name = "InventoryManager-MCP-Server"
+version = "0.0.9"
+description = "Inventory Management"
+authors = [{ name = "Akshay Kulkarni", email = "kulakshay97@gmail.com" }]
+dependencies = [
+    "uipath-mcp>=0.0.101",
+     "supabase",             
+    "python-dotenv",        
+    "typing-extensions", 
+    "uipath"   
+]
+requires-python = ">=3.11"

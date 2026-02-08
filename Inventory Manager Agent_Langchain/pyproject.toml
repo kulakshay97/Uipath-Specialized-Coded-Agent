@@ -1,0 +1,19 @@
+[project]
+name = "inventory-manager-agent"
+version = "0.0.2"
+description = "inventory-manager-agent"
+authors = [{ name = "Akshay Kulkarni", email = "kulakshay97@gmail.com" }]
+dependencies = [
+    "uipath-langchain>=0.0.106",
+    "langchain-anthropic>=0.3.8",
+    "langchain-core",         # for langchain_core.messages
+    "langgraph",              # for langgraph.graph
+    "pydantic",               # for Pydantic BaseModel
+    "uipath",                 # for UiPath SDK
+    "python-dotenv",          # for load_dotenv
+    "fastmcp",                # MCP FastMCP client/server
+    "slack-bolt[aiohttp]",    # async Slack Bolt with aiohttp support
+    "slack-sdk",              # Slack SDK
+    "langchain-google-genai"
+]
+requires-python = ">=3.10"

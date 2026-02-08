@@ -1,0 +1,70 @@
+{
+    "entryPoints": [
+        {
+            "filePath": "agent",
+            "uniqueId": "06019389-c3a9-4c20-86a1-b952a0191121",
+            "type": "agent",
+            "input": {
+                "type": "object",
+                "properties": {
+                    "query": {
+                        "title": "Query",
+                        "type": "string"
+                    },
+                    "tools": {
+                        "default": [],
+                        "items": {},
+                        "title": "Tools",
+                        "type": "array"
+                    },
+                    "selected_tool": {
+                        "default": null,
+                        "title": "Selected Tool",
+                        "type": "string"
+                    },
+                    "tool_args": {
+                        "additionalProperties": true,
+                        "default": {},
+                        "title": "Tool Args",
+                        "type": "object"
+                    },
+                    "tool_result": {
+                        "additionalProperties": true,
+                        "default": {},
+                        "title": "Tool Result",
+                        "type": "object"
+                    }
+                },
+                "required": [
+                    "query"
+                ]
+            },
+            "output": {
+                "type": "object",
+                "properties": {
+                    "response": {
+                        "default": null,
+                        "title": "Response",
+                        "type": "string"
+                    },
+                    "tool_used": {
+                        "default": null,
+                        "title": "Tool Used",
+                        "type": "string"
+                    },
+                    "tool_result": {
+                        "additionalProperties": true,
+                        "default": null,
+                        "title": "Tool Result",
+                        "type": "object"
+                    }
+                },
+                "required": []
+            }
+        }
+    ],
+    "bindings": {
+        "version": "2.0",
+        "resources": []
+    }
+}

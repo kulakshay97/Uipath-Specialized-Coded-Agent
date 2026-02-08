@@ -1,0 +1,5 @@
+{
+  "name": "InventoryManager-MCP-Server",
+  "version": "0.0.9",
+  "entryPoint": "server.py"
+}

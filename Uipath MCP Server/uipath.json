@@ -1,0 +1,15 @@
+{
+    "entryPoints": [
+        {
+            "filePath": "server.py",
+            "uniqueId": "962e813a-fb54-42fb-968c-6317a7c44e5a",
+            "type": "mcpserver",
+            "input": {
+                "SUPABASE_URL": "https://jzsvlywsinihesjefdjx.supabase.co",
+                "SUPABASE_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp6c3ZseXdzaW5paGVzamVmZGp4Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc1OTEyNzg3NiwiZXhwIjoyMDc0NzAzODc2fQ.ZE74zbzZb6PfgCaC32SVqYvJRODzgorL5mM-W9zUl3M",
+                "MCP_API_KEY":"rt_64BC1A9D53B633CC559F5ED77CB68BD056EDA9A664E6A8EEA9D5E93EFD5D403B-1"
+            },
+            "output": {}
+        }
+    ]
+}
